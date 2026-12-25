@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | 6006 Apps</title>
+  <meta name="description" content="Privacy policy for the Ride Tracker Android app from 6006 Apps.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <a class="brand" href="index.html">6006 Apps</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+      <a href="support.html">Support</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Ride Tracker for Android, from 6006 Apps. Last updated: December 25, 2026.</p>
+
+    <div class="summary">
+      <strong>In short:</strong> there is no account, and we run no servers that receive your data. Your rides are stored on your phone. A few things involve other services: the temperature lookup (US National Weather Service), Google Maps, Android's own phone backup, and two features that are off until you turn them on (Google Drive backup and Health Connect). We do not sell your data.
+    </div>
+
+    <h2>Who we are</h2>
+    <p>Ride Tracker is published by 6006 Apps, an independent developer. Contact: <a href="mailto:developer@6006apps.com">developer@6006apps.com</a>.</p>
+
+    <h2>What the app stores on your phone</h2>
+    <p>When you record a ride, the app saves it on your phone:</p>
+    <ul>
+      <li>the time of the ride, and your GPS route with altitude, accuracy and speed, once a second</li>
+      <li>distance, sensor speed, cadence and heart rate, and the gear you were in</li>
+      <li>the outdoor temperature at the start and end, if the temperature lookup is on</li>
+    </ul>
+    <p>It also stores your bike setups, your settings, and the names and Bluetooth addresses of the sensors you have paired. For troubleshooting, it keeps short notes about sensor connections for each ride (these can include a sensor's Bluetooth address). No screen shows them, and the app does not upload them. Your phone's own backup can include them.</p>
+    <p>This data is kept on your phone until you delete it. We do not receive it, and the app has no sign-up or login of its own. The app does not add its own encryption, so your data is protected by your phone's screen lock and Android's own protection of app storage.</p>
+
+    <h2>Permissions the app asks for</h2>
+    <ul>
+      <li><strong>Location (precise):</strong> to record your route, speed, distance and altitude, and to look up the temperature. A ride keeps recording with the screen off or another app open, and a "Recording ride" notification shows while it does, if you allow notifications. The app does not use Android's "background location" permission. While the Ride screen is open and location is already allowed, the app also turns on GPS to show whether it is ready to record. That position is not saved or sent anywhere.</li>
+      <li><strong>Nearby devices (Bluetooth):</strong> to find and connect to your speed, cadence and heart-rate sensors. The app does not use it to find your location.</li>
+      <li><strong>Notifications:</strong> to show the "Recording ride" notification.</li>
+      <li><strong>Health Connect (optional):</strong> only if you turn on saving rides there.</li>
+      <li><strong>Internet:</strong> for maps, the temperature lookup and the optional Drive backup.</li>
+    </ul>
+    <p>The app asks for each permission when it is first needed, and the ride still starts if you say no (without GPS, if you refuse precise location).</p>
+
+    <h2>Services the app contacts</h2>
+
+    <h2>Temperature lookup (US National Weather Service)</h2>
+    <p>To show the temperature for your rides, the app sends the time and your location at the start and end of each ride to the US National Weather Service (api.weather.gov). The location is rounded to two decimal places, which is about half a mile (1 km). This still counts as precise location. If your phone is offline, the app sends the request later, when it is back online. The request also carries the app's name and our contact email address, and, like any internet request, your phone's IP address. It does not include your name, your route or your heart rate. We do not receive any of this ourselves. The National Weather Service handles it under its own <a href="https://www.weather.gov/privacy">privacy policy</a>.</p>
+    <p>The lookup is on by default. You can turn it off at any time under Settings &rsaquo; Look up the temperature. Rides you record while it is off have no temperature. Temperatures are available in the United States only.</p>
+
+    <h2>Maps (Google Maps)</h2>
+    <p>The app shows your rides on Google Maps, on the ride page and the full-screen map. Your route line is drawn on your phone, but Google must be asked for the map of the area shown, so it can tell roughly where the ride was. Google's Maps software also collects technical data automatically, such as your IP address, device details (Android version and phone model), identifiers it creates for itself, and crash and performance information. This is handled under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+
+    <h2>Google sign-in (for Drive backup only)</h2>
+    <p>If you turn on Drive backup, the app uses Google's sign-in library to ask for access to Drive. While Drive backup is on, the app also checks with Google that it still has that access when you open Settings. No ride data is sent for these checks. If Drive backup is off, the app does not contact Google for this, unless you use Reset app to disconnect Drive or delete your rides there.</p>
+
+    <h2>Optional features, off until you turn them on</h2>
+
+    <h2>Google Drive backup</h2>
+    <p>If you turn this on and choose your Google account, the app saves your rides as CSV files in a folder called "RideTracker" in your own Google Drive. There is one file per ride, plus one summary file. Each ride file holds the whole ride: the route (latitude and longitude), altitude, speed, cadence, heart rate and gear for every second. The summary lists your rides with their totals, bike details and temperatures.</p>
+    <ul>
+      <li>The app asks Google for the narrowest Drive permission (<code>drive.file</code>), so it can see only the files it created, not the rest of your Drive. It does not learn your email address or which account you chose.</li>
+      <li>Uploads happen after a ride on Wi-Fi or another unmetered connection (this has its own switch), or when you choose Upload for a ride.</li>
+      <li>We do not receive these files. They are in your Google account, under Google's terms.</li>
+      <li>Turning the switch off stops uploads. Files already in Drive stay there until you delete them.</li>
+    </ul>
+
+    <h2>Health Connect</h2>
+    <p>If you turn this on and grant permission, the app writes each ride to Health Connect on your phone after you stop it: the exercise session and its pauses, the route, distance, elevation gain, speed, cadence and heart rate, along with your phone's make and model. Earlier rides are sent only if you say yes when asked. You can refuse the route, distance, elevation gain, speed or heart rate separately. Cadence is included with the ride itself.</p>
+    <p>The app only writes to Health Connect; it does not read your health data from it. Other apps that you allow in Health Connect can read what the app wrote. You can review or delete that data, and change the permissions, in Health Connect's settings. This data is not sold and is not used for advertising.</p>
+
+    <h2>Your phone's own backup</h2>
+    <p>If backup is turned on in your phone's settings, Android includes the app's data in it: your rides, with their routes and heart rate, your settings, and the names and Bluetooth addresses of your paired sensors. Google stores this copy in your Google account. We cannot see it. It lets your rides come back when you reinstall the app or move to a new phone. You can turn it off in your phone's backup settings.</p>
+
+    <h2>Crash reports</h2>
+    <p>There is no crash reporting service. If the app crashes, the next time you open it, it asks whether to send a crash report. You can view the report first. It contains the app version, your phone's make and model, the Android version, and the types of error and the lines of code involved (not the error messages, which can carry data). If you choose Send, the app opens your own email app with the report attached, addressed to us; you send it from there, so we see your email address. Nothing is sent otherwise. We keep emails you send us, including crash reports, only as long as we need them to answer you or fix the problem, and then delete them. You can ask us to delete yours sooner by writing to <a href="mailto:developer@6006apps.com">developer@6006apps.com</a>.</p>
+
+    <h2>Who we share data with</h2>
+    <p>We do not sell your data. The app contains no advertising or analytics software. The only outside parties involved are the ones described above: the US National Weather Service, Google (Maps, sign-in for Drive, your Drive, and Android's phone backup), and, on your own phone, Health Connect and the apps you allow there. We may also disclose information if the law requires it.</p>
+
+    <h2>Your choices and deleting your data</h2>
+    <ul>
+      <li><strong>Delete a ride:</strong> use the menu next to a ride in History. This does not delete copies in Google Drive or Health Connect.</li>
+      <li><strong>Reset app</strong> (Settings) lets you choose what to erase: ride history, bike setups, paired sensors, settings, and the rides in your Google Drive. Nothing is ticked at first. Deleting from Drive needs Drive to be connected. The files go to Drive's trash, where Google deletes them after 30 days, and the empty folder stays. You can also disconnect Google Drive there, which ends the app's access.</li>
+      <li>Rides already saved to Health Connect are not removed by the app. Remove them in Health Connect.</li>
+      <li>Uninstalling the app removes what it stores on your phone. Files in your Drive stay until you delete them, and your phone's backup may bring your rides back if you reinstall.</li>
+      <li>You can turn off the temperature lookup, Drive backup and Health Connect in Settings, and revoke any permission in your Android settings.</li>
+      <li>To ask about your data, email <a href="mailto:developer@6006apps.com">developer@6006apps.com</a>. Because we do not receive your ride data, we generally cannot see it, but we will help where we can.</li>
+    </ul>
+
+    <h2>Security</h2>
+    <p>The app's own internet requests use HTTPS. We run no servers that hold your data. The data on your phone relies on your phone's lock screen and Android's protection; see "What the app stores on your phone."</p>
+
+    <h2>Children</h2>
+    <p>Ride Tracker is not directed to children under 13, and we do not knowingly collect personal information from them.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If we change how the app handles data, we will update this page and the date at the top.</p>
+
+    <h2>Contact</h2>
+    <p>6006 Apps &middot; <a href="mailto:developer@6006apps.com">developer@6006apps.com</a></p>
+  </main>
+
+  <footer>
+    &copy; 2026 6006 Apps &middot; <a href="privacy.html">Privacy</a> &middot; <a href="support.html">Support</a>
+  </footer>
+</body>
+</html>
